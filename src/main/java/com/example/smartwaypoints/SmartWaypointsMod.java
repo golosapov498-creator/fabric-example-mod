@@ -25,7 +25,7 @@ public class SmartWaypointsMod implements ClientModInitializer {
                 "key.smartwaypoints.menu",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_M,
-                "category.smartwaypoints"
+                KeyBinding.Category.MISC
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
